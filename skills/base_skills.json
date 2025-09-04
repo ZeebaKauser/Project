@@ -1,0 +1,19 @@
+{
+  "skills": [
+    "python","java","javascript","typescript","sql","node.js","react","angular",
+    "docker","kubernetes","aws","azure","gcp","linux","git",
+    "data structures","algorithms","rest api","oop",
+    "ml","nlp","pandas","numpy","scikit-learn","tensorflow","pytorch",
+    "flask","django","fastapi","spark","hadoop","airflow"
+  ],
+  "aliases": {
+    "js": "javascript",
+    "ts": "typescript",
+    "reactjs": "react",
+    "node": "node.js",
+    "k8s": "kubernetes",
+    "object oriented programming": "oop",
+    "restful api": "rest api",
+    "natural language processing": "nlp"
+  }
+}

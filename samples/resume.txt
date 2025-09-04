@@ -1,0 +1,1 @@
+Software Engineer with Python, SQL, Flask, Pandas, Git, Linux. Built ETL pipelines and REST APIs. Deployed on AWS.

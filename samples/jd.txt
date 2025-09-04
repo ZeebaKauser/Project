@@ -1,0 +1,1 @@
+Hiring a Python Backend Developer. Requirements: Python, SQL, Flask, REST API, Docker, AWS, Git. Bonus: Pandas, Linux.
